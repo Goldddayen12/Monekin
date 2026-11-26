@@ -1,3 +1,15 @@
+> **Catatan / Disclaimer:**
+> Repositori ini adalah *fork* (salinan modifikasi) dari proyek asli **[Monekin](https://github.com/enrique-lozano/Monekin)** yang dibuat oleh **[Enrique Lozano](https://github.com/enrique-lozano)**.
+>
+> **Perubahan yang dilakukan pada repositori ini:**
+> - Menambahkan terjemahan Bahasa Indonesia (`id.i18n.json`).
+> - Menambahkan konfigurasi *build* APK otomatis melalui GitHub Actions.
+>
+> Seluruh hak cipta dan kode inti aplikasi sepenuhnya milik pengembang asli.
+
+---
+
+
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
