@@ -28,9 +28,9 @@ Proyek ini menghadirkan pengalaman menggunakan Monekin sepenuhnya dalam **Bahasa
 ## 📸 Tampilan Aplikasi
 
 <p align="center">
-  <img src="screenshots/dashboard_id.png" width="230" alt="Dashboard Bahasa Indonesia" />
-  <img src="screenshots/transactions_id.png" width="230" alt="Daftar Transaksi" />
-  <img src="screenshots/settings_id.png" width="230" alt="Pengaturan Bahasa" />
+  <img src="dashboard_id.png" width="230" alt="Dashboard Bahasa Indonesia" />
+  <img src="transactions_id.png" width="230" alt="Daftar Transaksi" />
+  <img src="settings_id.png" width="230" alt="Pengaturan Bahasa" />
 </p>
 
 *(Ganti nama file di atas sesuai dengan nama file screenshot milikmu)*
